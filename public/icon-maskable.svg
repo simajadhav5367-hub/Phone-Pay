@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#5f259f"/>
+  <circle cx="256" cy="256" r="158" fill="#4f1d87" opacity="0.55"/>
+  <text
+    x="256"
+    y="324"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="Noto Sans Devanagari, Lohit Devanagari, FreeSans, sans-serif"
+    font-weight="700"
+    font-size="210"
+  >पे</text>
+</svg>
